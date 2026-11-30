@@ -42,19 +42,7 @@ A sophisticated corporate product launch invitation and VIP accreditation system
 
 ---
 
-## 📤 How to Push to GitHub (Showing All 3 Contributors)
 
-Follow these simple steps in PowerShell or Git Bash to publish the project to GitHub:
-
-### Step 1: Create a New GitHub Repository
-1. Log in to [GitHub](https://github.com/) with the **`prateekkumar7007-cloud`** account.
-2. Click **New Repository** &rarr; Name it `iris-product-launch-rsvp` (set it to **Public**).
-3. Do **NOT** check "Add a README" or ".gitignore" (we already have them).
-4. Click **Create repository** and copy your repository URL (e.g., `https://github.com/prateekkumar7007-cloud/iris-product-launch-rsvp.git`).
-
-### Step 2: Push the Local Repository
-Open PowerShell inside the project directory:
-```powershell
 cd "c:\Users\Prateek Kumar\Downloads\Euro Truck Simulator 2 [DODI Repack]\corporate-product-launch"
 
 # 1. Add your remote GitHub URL
